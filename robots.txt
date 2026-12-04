@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devianchard021.github.io/macdm-download/sitemap.xml

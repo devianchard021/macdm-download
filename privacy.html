@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – MacDM</title>
+<meta name="description" content="What the MacDM app and its browser extension do with your information: everything stays on your Mac, with no account, analytics or advertising.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="stylesheet" href="style.css?v=ab4697d90a">
+<link rel="canonical" href="https://devianchard021.github.io/macdm-download/privacy.html">
+</head>
+<body>
+<header class="nav scrolled">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="MacDM home">
+      <img src="images/icon-64.png" width="28" height="28" alt="">
+      <span>MacDM</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#specs">Specs</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="downloads/MacDM-0.10.0.dmg" download>Download</a>
+  </div>
+</header>
+
+<main class="document">
+  <div class="wrap">
+<h1>MacDM privacy policy</h1>
+<p>MacDM is a download manager for macOS, and the MacDM browser extension hands downloads from your browser to it. This page says what they do with your information.</p>
+<h2>The browser extension</h2>
+<ul>
+  <li><strong>What it reads:</strong> the address of a file you download, the page you downloaded it from, and your browser's user agent. If you turn on <strong>Send cookies</strong> in its options (off by default, and the browser asks you first), it also reads the cookies of that file's own site, so downloads that need you signed in keep working.</li>
+  <li><strong>Where it goes:</strong> only to the MacDM app on the same Mac: through MacDM's helper, which the browser starts on your Mac (native messaging), or through a <code>macdm://</code> link that macOS hands to the app. The extension sends nothing to any server, ours or anyone else's.</li>
+  <li><strong>Private windows:</strong> it leaves their downloads to the browser unless you turn on <strong>Also catch downloads in private windows</strong> in its options (and allow it in private windows in the browser). Then they go to MacDM like any other, and show in its download list.</li>
+  <li><strong>What it keeps:</strong> its own settings, and a note about the last download it handled (shown in its popup), in the browser's extension storage on your Mac.</li>
+  <li><strong>Site access:</strong> if you turn on the Download button on videos or the click keys, the browser asks to let the extension run on the sites you visit. It uses that only to show the button and notice the keys you hold while clicking a link.</li>
+</ul>
+<h2>The MacDM app</h2>
+<ul>
+  <li><strong>Your downloads:</strong> the list of downloads (their addresses, names and folders) and your settings are kept on your Mac in <code>~/Library/Application Support/MacDM/</code>, readable by your user account only. Cookies sent with a download are dropped once it finishes, unless it belongs to a synchronization queue, which needs them to check for a newer version.</li>
+  <li><strong>Passwords</strong> for sites and proxies are kept in your macOS Keychain.</li>
+  <li><strong>The log</strong> in <code>~/Library/Logs/MacDM/</code> records what MacDM did, such as which downloads started, finished or failed. It names sites and file names but leaves out the rest of a link, which can carry sign-in tokens. It stays on your Mac unless you export it with Help ▸ Export Diagnostics and send it to someone yourself.</li>
+  <li><strong>Network:</strong> MacDM connects to the sites you download from. When you point at a video's Download button, it also asks that video's site which qualities it comes in (through yt-dlp), so the menu can list them. Apart from that, it checks GitHub once a week for a new version of yt-dlp (you can turn that off in Settings ▸ Video), and contacts GitHub when you ask it to install yt-dlp or deno.</li>
+  <li>MacDM has no account, no analytics, no advertising, and no server of its own.</li>
+</ul>
+<h2>Contact</h2>
+<p>Questions about this policy: contact the person or team who gave you MacDM.</p>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-fine">
+      <p>© 2026 MacDM</p>
+      <p><a href="index.html">Home</a> · <a href="index.html#install">Install</a> · <a href="index.html#faq">FAQ</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

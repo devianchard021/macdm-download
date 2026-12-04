@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacDM – Fast download manager for Mac</title>
+<meta name="description" content="MacDM splits downloads over several connections, resumes them after a crash or restart, and takes downloads and videos from Chrome, Edge, Brave and Firefox. For macOS 14 or later.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="style.css?v=ab4697d90a">
+<script>
+  // Sections fade in as they scroll into view (site.js). If that script never runs, show them anyway.
+  document.documentElement.classList.add("js");
+  setTimeout(() => { if (!window.macdmSite) document.documentElement.classList.remove("js"); }, 2500);
+</script>
+<script src="site.js?v=ab4697d90a" defer></script>
+<link rel="canonical" href="https://devianchard021.github.io/macdm-download/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://devianchard021.github.io/macdm-download/">
+<meta property="og:title" content="MacDM – Fast download manager for Mac">
+<meta property="og:description" content="Multi-connection downloads that resume after a crash or restart, straight from your browser. Videos too.">
+<meta property="og:image" content="https://devianchard021.github.io/macdm-download/images/hero-window.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MacDM",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 14 or later",
+  "softwareVersion": "0.10.0",
+  "fileSize": "8.0 MB",
+  "downloadUrl": "https://devianchard021.github.io/macdm-download/downloads/MacDM-0.10.0.dmg",
+  "description": "A download manager for macOS: multi-connection downloads that resume after a crash or restart, browser integration for Chrome, Edge, Brave, Opera, Vivaldi, Arc and Firefox, video downloads, queues and a scheduler.",
+  "screenshot": "https://devianchard021.github.io/macdm-download/images/hero-window.png"
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="MacDM home">
+      <img src="images/icon-64.png" width="28" height="28" alt="">
+      <span>MacDM</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#browsers">Browsers</a>
+      <a href="#specs">Specs</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="downloads/MacDM-0.10.0.dmg" download>Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"><span class="glow g1"></span><span class="glow g2"></span><span class="grid"></span></div>
+    <div class="wrap hero-copy">
+      <a class="announce reveal" href="#browsers">
+        <span class="tag">New in 0.10.0</span>
+        <span>No more “Open MacDM?” prompts in your browser</span>
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <h1 class="reveal">Downloads that <em>never</em> give&nbsp;up.</h1>
+      <p class="lede reveal">MacDM splits every download over several connections, picks up where it left off after a crash or a restart, and takes over from your browser without a single prompt. Videos too.</p>
+      <div class="cta reveal">
+        <a class="btn btn-primary btn-lg" href="downloads/MacDM-0.10.0.dmg" download>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Mac
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#features">See what it does</a>
+      </div>
+      <p class="meta reveal">Version 0.10.0 · 8.0 MB · macOS 14 or later · Apple Silicon and Intel</p>
+    </div>
+
+    <div class="wrap stage reveal" aria-hidden="true">
+      <div class="window">
+        <img src="images/hero-window.png" width="1180" height="480" alt="">
+      </div>
+      <div class="float float-conn">
+        <div class="float-head">
+          <img src="images/icon-64.png" width="34" height="34" alt="">
+          <div class="float-title"><b>ubuntu-24.04-desktop.iso</b><span data-hero-done>65.1 of 96.0 MB</span></div>
+          <b class="speed" data-hero-speed>11.1 MB/s</b>
+        </div>
+        <div class="segbar" data-hero-bar><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="float-foot"><span>8 connections</span><span class="ok">Resumable</span></div>
+      </div>
+      <div class="float float-toast">
+        <span class="dot"></span>
+        <div><b>Picked up where it stopped</b><span>After a restart, at 67%</span></div>
+      </div>
+      <div class="float float-pill">
+        <svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".18"/><path d="m6 10.2 2.6 2.6L14 7.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Sent from Chrome · no prompt
+      </div>
+    </div>
+
+    <div class="wrap works-with reveal">
+      <p>Works with</p>
+      <ul>
+        <li>Chrome</li><li>Edge</li><li>Brave</li><li>Opera</li><li>Vivaldi</li><li>Arc</li><li>Firefox</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Bento features -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Features</p>
+        <h2 id="features-title">Built for big files<br>and bad connections.</h2>
+        <p class="sub">Everything you’d expect from a serious download manager, made for the Mac.</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile tile-conn reveal">
+          <div class="tile-copy">
+            <h3>Eight connections. One file.</h3>
+            <p>Each download is split into parts that arrive at the same time. When a part finishes, the slowest one left is split again, so no connection sits idle.</p>
+          </div>
+          <div class="viz-conn" aria-hidden="true" data-conn>
+            <div class="conn-top"><span>ubuntu-24.04-desktop.iso</span><b data-conn-speed>11.1 MB/s</b></div>
+            <div class="conn-rows">
+              <div class="conn-row"><span>1</span><i><b></b></i><em>0%</em></div>
+              <div class="conn-row"><span>2</span><i><b></b></i><em>0%</em></div>
+              <div class="conn-row"><span>3</span><i><b></b></i><em>0%</em></div>
+              <div class="conn-row"><span>4</span><i><b></b></i><em>0%</em></div>
+              <div class="conn-row"><span>5</span><i><b></b></i><em>0%</em></div>
+              <div class="conn-row"><span>6</span><i><b></b></i><em>0%</em></div>
+              <div class="conn-row"><span>7</span><i><b></b></i><em>0%</em></div>
+              <div class="conn-row"><span>8</span><i><b></b></i><em>0%</em></div>
+            </div>
+            <svg class="spark" viewBox="0 0 300 60" preserveAspectRatio="none">
+              <defs><linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43d6a6" stop-opacity=".35"/><stop offset="1" stop-color="#43d6a6" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 52 C30 50 40 18 70 16 S120 12 150 10 S210 14 240 9 S280 8 300 8 V60 H0Z" fill="url(#sparkFill)"/>
+              <path d="M0 52 C30 50 40 18 70 16 S120 12 150 10 S210 14 240 9 S280 8 300 8" fill="none" stroke="#43d6a6" stroke-width="2"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="tile tile-resume reveal">
+          <div class="tile-copy">
+            <h3>Resume after anything</h3>
+            <p>Progress is saved every second. Quit, lose power or lose the network, and MacDM carries on.</p>
+          </div>
+          <div class="resume-card" aria-hidden="true">
+            <div class="rc-top"><span>ubuntu-24.04-desktop.iso</span><b>67%</b></div>
+            <div class="rc-bar"><i></i></div>
+            <div class="rc-foot"><span>64.3 of 96.0 MB saved</span><span>Resumable</span></div>
+          </div>
+          <ol class="timeline" aria-hidden="true">
+            <li class="bad"><b>Power cut</b><span>at 67%</span></li>
+            <li class="wait"><b>Mac restarted</b><span>MacDM opens</span></li>
+            <li class="good"><b>Picked up at 67%</b><span>file unchanged on the server</span></li>
+          </ol>
+        </article>
+
+        <article class="tile tile-video reveal">
+          <div class="tile-copy">
+            <h3>Videos and playlists</h3>
+            <p>Every quality the video comes in, with its size, right on the player. YouTube and the other sites yt-dlp supports.</p>
+          </div>
+          <div class="viz-video" aria-hidden="true">
+            <div class="player">
+              <span class="dl-pill">Download ▾</span>
+              <div class="menu">
+                <p class="menu-h">Download with MacDM</p>
+                <p>2160p <i class="k">4K</i> <small>WEBM · 72 MB</small></p>
+                <p>1440p <small>WEBM · 35 MB</small></p>
+                <p class="hl">1080p <small>MP4 · 20 MB</small></p>
+                <p>720p <small>MP4 · 14 MB</small></p>
+                <p>480p <small>MP4 · 10 MB</small></p>
+                <p>Audio only <small>M4A · 4.1 MB</small></p>
+                <hr>
+                <p><span class="tick">✓</span>Subtitles in your languages</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile tile-browsers reveal">
+          <div class="tile-copy">
+            <h3>No prompts in your browser</h3>
+            <p>The extension hands downloads straight to MacDM. Only the MacDM extension can, and you still confirm each one.</p>
+          </div>
+          <div class="viz-list" aria-hidden="true">
+            <div class="switch-row"><span>Open MacDM without the browser asking</span><i class="switch"></i></div>
+            <div class="row"><span>Google Chrome</span><em>Connected</em></div>
+            <div class="row"><span>Microsoft Edge</span><em>Connected</em></div>
+            <div class="row"><span>Brave</span><em>Connected</em></div>
+            <div class="row"><span>Firefox</span><em>Connected</em></div>
+          </div>
+        </article>
+
+        <article class="tile tile-queue reveal">
+          <div class="tile-copy">
+            <h3>Queues and a scheduler</h3>
+            <p>Run a queue a few files at a time, overnight, and let your Mac sleep when it’s done.</p>
+          </div>
+          <div class="viz-queue" aria-hidden="true">
+            <div class="queue-head"><b>Night queue</b><span>1:00 – 7:00 · 3 at a time</span></div>
+            <div class="q-item"><span class="q-dot run"></span><span>course-videos.zip</span><em>42%</em></div>
+            <div class="q-item"><span class="q-dot run"></span><span>dataset-2026.tar.gz</span><em>18%</em></div>
+            <div class="q-item"><span class="q-dot run"></span><span>sdk-installer.pkg</span><em>9%</em></div>
+            <div class="q-item"><span class="q-dot"></span><span>backup-photos.zip</span><em>Waiting</em></div>
+            <div class="queue-foot">When done: <b>Sleep</b></div>
+          </div>
+        </article>
+
+        <article class="tile tile-small reveal">
+          <svg class="tile-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h6l2 2h10v10H3zM12 12v5m0 0-2-2m2 2 2-2"/></svg>
+          <h3>Site Grabber</h3>
+          <p>Collect every file of a type from a site, or save the whole site for browsing offline. Saved projects fetch only what’s new.</p>
+        </article>
+
+        <article class="tile tile-small reveal">
+          <svg class="tile-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 18a8 8 0 1 1 16 0M12 18l4.5-6.5M3 18h18"/></svg>
+          <h3>Speed limits and quotas</h3>
+          <p>Cap the total speed, one download or one server, or how much comes down each hour, so the rest of the house can still browse.</p>
+        </article>
+
+        <article class="tile tile-small tile-private reveal">
+          <svg class="tile-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5zM12 15v2"/></svg>
+          <h3>Private by design</h3>
+          <p>No account and no tracking. Your list and settings stay on your Mac, and site and proxy passwords live in the Keychain.</p>
+        </article>
+
+        <article class="tile tile-langs reveal">
+          <div class="tile-copy">
+            <h3>Speaks your language</h3>
+            <p>13 languages, with Arabic and Persian laid out right to left. Light and dark, three toolbar styles, your own colors.</p>
+          </div>
+          <ul class="langs" aria-label="Languages">
+            <li>English</li><li lang="ar" dir="rtl">العربية</li><li lang="de">Deutsch</li><li lang="es">Español</li><li lang="fa" dir="rtl">فارسی</li><li lang="fr">Français</li><li lang="it">Italiano</li><li lang="ja">日本語</li><li lang="ko">한국어</li><li lang="pt-BR">Português</li><li lang="ru">Русский</li><li lang="tr">Türkçe</li><li lang="zh-Hans">简体中文</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Numbers -->
+  <section class="numbers" aria-label="MacDM in numbers">
+    <div class="wrap">
+      <div class="numbers-row">
+        <div class="reveal"><b>32</b><span>connections per file, at most</span></div>
+        <div class="reveal"><b>1,800</b><span>video sites, through yt-dlp</span></div>
+        <div class="reveal"><b>13</b><span>languages</span></div>
+        <div class="reveal"><b>8.0 MB</b><span>one app for every Mac</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deep dive: connections -->
+  <section class="section deep" aria-labelledby="progress-title">
+    <div class="wrap split">
+      <div class="split-copy reveal">
+        <p class="kicker">Progress window</p>
+        <h2 id="progress-title">See every connection at&nbsp;work.</h2>
+        <p>The progress window shows which part of the file each connection is fetching, how fast it’s going, and whether the server lets the download resume. Pause it, change its speed limit, or tell MacDM what to do when it finishes.</p>
+        <ul class="ticks">
+          <li>Up to 32 connections, with limits for servers that allow only one or two</li>
+          <li>HTTP, HTTPS and FTP, through HTTP or SOCKS proxies</li>
+          <li>Logins for sites and proxies, kept in the Keychain</li>
+        </ul>
+      </div>
+      <figure class="shot reveal">
+        <img src="images/progress-window.png" width="560" height="595" loading="lazy" alt="The progress window for ubuntu-24.04-desktop.iso: 89% downloaded at 11.1 MB/s, a speed graph, and a bar split into eight parts with a row for each connection.">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Deep dive: browsers -->
+  <section class="section deep" id="browsers" aria-labelledby="browsers-title">
+    <div class="wrap split reverse">
+      <div class="split-copy reveal">
+        <p class="kicker">Browser integration</p>
+        <h2 id="browsers-title">Your browser hands over. No&nbsp;questions.</h2>
+        <p>Click a download in Chrome, Edge, Brave, Opera, Vivaldi, Arc or Firefox and it opens in MacDM instead, with the page it came from and, if you allow it, your sign-in. MacDM talks to its extension directly, so the browser never asks “Open MacDM?”.</p>
+        <ol class="flow">
+          <li><b>You click a download</b><span>Files of the types you choose, or any link with ⌥⇧-click</span></li>
+          <li><b>The extension hands it over</b><span>Through MacDM’s helper, which only the MacDM extension can reach</span></li>
+          <li><b>You confirm it in MacDM</b><span>Pick the folder and name, then it downloads at full speed</span></li>
+        </ol>
+      </div>
+      <figure class="shot reveal">
+        <img src="images/settings-browsers.png" width="620" height="548" loading="lazy" alt="MacDM's Settings, Browsers tab: “Open MacDM without the browser asking each time” is on, and Google Chrome, Microsoft Edge, Brave and Firefox are each marked Connected.">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="section" id="specs" aria-labelledby="specs-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Specs</p>
+        <h2 id="specs-title">Under the hood.</h2>
+      </div>
+      <dl class="specs reveal">
+        <div><dt>Requirements</dt><dd>macOS 14 Sonoma or later. One app for Apple Silicon and Intel.</dd></div>
+        <div><dt>Download</dt><dd>Version 0.10.0, 8.0 MB</dd></div>
+        <div><dt>Protocols</dt><dd>HTTP, HTTPS and FTP</dd></div>
+        <div><dt>Connections</dt><dd>1 to 32 per file, split again as parts finish, with limits per server</dd></div>
+        <div><dt>Resuming</dt><dd>After quitting, a crash or a power cut, once it has checked the file hasn’t changed</dd></div>
+        <div><dt>Proxies</dt><dd>Your Mac’s proxy, or HTTP and SOCKS5 with a login</dd></div>
+        <div><dt>Browsers</dt><dd>Chrome, Edge, Brave, Opera, Vivaldi, Arc and Firefox</dd></div>
+        <div><dt>Video</dt><dd>YouTube and the other sites yt-dlp supports, with subtitles and playlists</dd></div>
+        <div><dt>Scheduling</dt><dd>Queues, start and stop times, then open a file, quit, sleep or shut down</dd></div>
+        <div><dt>Languages</dt><dd>13, including Arabic and Persian right to left</dd></div>
+        <div><dt>Command line</dt><dd>The same engine as <code>dm</code>, for scripts</dd></div>
+        <div><dt>Privacy</dt><dd>No account, no analytics. <a href="privacy.html">Privacy policy</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Install -->
+  <section class="section" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Install</p>
+        <h2 id="install-title">Up and running in a&nbsp;minute.</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><span class="num">1</span><h3>Download</h3><p><a href="downloads/MacDM-0.10.0.dmg" download>MacDM 0.10.0</a>, 8.0 MB. One app for every Mac on macOS 14 or later.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>Drag to Applications</h3><p>Open the downloaded file and drag MacDM onto the Applications folder.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>Open it</h3><p>A short welcome picks your download folder and connects your browsers. Then MacDM waits in the menu bar.</p></li>
+      </ol>
+      <div class="notice reveal" role="note">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M12 3 2 20h20L12 3Zm0 6v5m0 3v.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <h3>If macOS won’t open MacDM</h3>
+          <p>This version isn’t notarized by Apple yet, so the first time, macOS says it can’t check it. Open <strong>System Settings ▸ Privacy &amp; Security</strong>, scroll to the message about MacDM and click <strong>Open Anyway</strong>. You only do this once.</p>
+        </div>
+      </div>
+
+      <div class="extension reveal">
+        <div>
+          <h3>Add the browser extension</h3>
+          <p>It sends your downloads and videos to MacDM. One extension for Chrome, Edge, Brave, Opera, Vivaldi and Arc.</p>
+        </div>
+        <ol class="ext-steps">
+          <li>Download <a href="downloads/MacDM-chrome-0.13.0.zip" download>the extension</a> and double-click it to unzip it. Keep the folder somewhere it can stay.</li>
+          <li>Open <code>chrome://extensions</code> (or <code>edge://</code>, <code>brave://</code>…) and turn on <strong>Developer mode</strong>.</li>
+          <li>Drag the unzipped folder onto the page. Firefox follows once Mozilla lists the add-on.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-wrap">
+      <div class="section-head reveal">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">Questions, answered.</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Is there an IDM for Mac?</summary>
+          <p>Internet Download Manager is made for Windows only. MacDM is a separate Mac app that works the same way: several connections per file, resuming, browser integration, queues, a scheduler and a site grabber. It isn’t made by or affiliated with the makers of IDM.</p>
+        </details>
+        <details>
+          <summary>Which Macs does MacDM run on?</summary>
+          <p>Any Mac with macOS 14 Sonoma or later, Apple Silicon or Intel. It’s one app for both.</p>
+        </details>
+        <details>
+          <summary>How much faster are downloads?</summary>
+          <p>It depends on the server. Many servers limit the speed of each connection, and then several connections together go several times faster. When the bottleneck is your own internet connection, more connections won’t help, but resuming still saves you from starting over.</p>
+        </details>
+        <details>
+          <summary>What do I need for videos?</summary>
+          <p>MacDM uses yt-dlp to find a video’s streams and installs it for you from its welcome screen or Settings ▸ Video. For YouTube above 360p it also needs ffmpeg, which installs through Homebrew. Download only videos you have the right to.</p>
+        </details>
+        <details>
+          <summary>Does the extension send my browsing anywhere?</summary>
+          <p>No. It sends the address of each file you download, and the page it came from, to MacDM on your Mac and nowhere else. Cookies are off until you turn them on. See the <a href="privacy.html">privacy policy</a>.</p>
+        </details>
+        <details>
+          <summary>Can I use it from Terminal?</summary>
+          <p>The same engine comes as a command-line tool, <code>dm</code>, for scripts: <code>dm get URL -o folder</code>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final call to action -->
+  <section class="final" aria-labelledby="final-title">
+    <div class="final-glow" aria-hidden="true"></div>
+    <div class="wrap final-inner reveal">
+      <img src="images/icon-256.png" width="112" height="112" alt="" loading="lazy">
+      <h2 id="final-title">Your next download<br>deserves better.</h2>
+      <a class="btn btn-primary btn-lg" href="downloads/MacDM-0.10.0.dmg" download>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download MacDM
+      </a>
+      <p class="meta">Version 0.10.0 · 8.0 MB · macOS 14 or later</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#top"><img src="images/icon-64.png" width="28" height="28" alt=""><span>MacDM</span></a>
+      <p>The download manager for macOS.</p>
+    </div>
+    <nav aria-label="Product">
+      <h4>Product</h4>
+      <a href="#features">Features</a>
+      <a href="#browsers">Browser integration</a>
+      <a href="#specs">Specs</a>
+      <a href="downloads/MacDM-0.10.0.dmg" download>Download</a>
+    </nav>
+    <nav aria-label="Help">
+      <h4>Help</h4>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy.html">Privacy policy</a>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="footer-fine">
+      <p>© 2026 MacDM</p>
+      <p>MacDM is not affiliated with Tonec Inc. or Internet Download Manager. Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
